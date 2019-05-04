@@ -58,6 +58,6 @@ Static Gui is gui, that has the same appearance for all players. It's generated 
 ## Dynamic Gui
 Dynamic Gui is now work in progress, so wait for next version.
 
-## Plugins using this library.
+## Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
 1. [ZombieApocalypse](https://www.spigotmc.org/resources/zombieapocalypse.34779/) - since 2.0.4
