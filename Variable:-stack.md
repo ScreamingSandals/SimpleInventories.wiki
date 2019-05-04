@@ -1,5 +1,5 @@
 ## `stack`
-Stack property is just any Bukkit's ItemStack
+Stack variable is just any Bukkit's ItemStack
 
 ```yaml
 - stack:
