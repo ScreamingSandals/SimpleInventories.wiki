@@ -1,6 +1,6 @@
 # How to use Dynamic Gui
 
-1. Register listener for your plugin, not for each creator as in StaticGuiCreator!
+1. Register listener for your plugin, not for each creator like StaticInventoryListener!
    ```java
    ...
 
