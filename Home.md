@@ -55,8 +55,8 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 ## [Static Gui](https://github.com/Misat11/SimpleGuiFormat/wiki/How-to-use-Static-Gui)
 Static Gui is gui, that has the same appearance for all players. It's generated only once.
 
-## Dynamic Gui
-Dynamic Gui is now work in progress, so wait for next version.
+## [Dynamic Gui](https://github.com/Misat11/SimpleGuiFormat/wiki/How-to-use-Dynamic-Gui)
+Dynamic Gui is generated when player wants to open this inventory and it could have another appearance for each player.
 
 ## Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
