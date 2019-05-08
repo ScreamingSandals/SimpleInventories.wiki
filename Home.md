@@ -16,11 +16,31 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    <dependency>
      <groupId>misat11.lib.sgui</groupId>
      <artifactId>SimpleGuiFormat</artifactId>
-     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.3 -->
+     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.4 -->
      <scope>compile</scope>
    </dependency>
    ```
-1. Select Gui Type (Static or Dynamic) and use it (look below)
+1. Use it
+   ```java
+   ...
+
+   Bukkit.getServer().getPluginManager().registerEvents(new InventoryListener(), plugin); // for all guis
+
+   ...
+
+   SimpleGuiFormat format = new SimpleGuiFormat("My gui", backItem, pageBackItem, pageForwardItem, cosmeticItem);
+   format.load(plugin.getDataFolder(), "gui.yml"); // load yml file
+
+   // here you can modify 
+
+   Bukkit.getServer().getPluginManager().registerEvents(new MyGuiListener(format), plugin); // create your listener for one inventory or for more inventories, it depends on you
+
+   format.generateData(); // generate data after all listeners are registered and format is completely set
+
+   // here you cannot modify format
+
+   ...
+   ```
 1. Relocate package
    ```xml
    <build>
@@ -51,12 +71,6 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 1. Build your plugin and enjoy it
 
    `mvn install`
-
-## [Static Gui](https://github.com/Misat11/SimpleGuiFormat/wiki/How-to-use-Static-Gui)
-Static Gui is gui, that has the same appearance for all players. It's generated only once.
-
-## [Dynamic Gui](https://github.com/Misat11/SimpleGuiFormat/wiki/How-to-use-Dynamic-Gui)
-Dynamic Gui is generated when player wants to open this inventory and it could have another appearance for each player.
 
 ## Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
