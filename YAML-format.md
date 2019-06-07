@@ -1,40 +1,26 @@
 # YAML Format
 This library use `.yml` files for guis!
 
-## How to load `.yml`?
+## How to load `.yml`? (For Developers)
 Just load it as any other `.yml` configuration file!
 ```java
-import java.io.File;
-import java.io.IOException;
-
-import org.bukkit.configuration.file.YamlConfiguration;
-import org.bukkit.configuration.InvalidConfigurationException;
 
 import misat11.lib.sgui.SimpleGuiFormat;
 
 ...
- 
-File file = new File(plugin.getDataFolder(), "gui.yml");
 
-YamlConfiguration config = new YamlConfiguration();
+SimpleGuiFormat format = new SimpleGuiFormat(..., ..., some parameters, ..., ...);
 
 try {
-  config.load(file);
-} catch (IOException e) {
-  e.printStackTrace();
-} catch (InvalidConfigurationException e) {
+  format.loadFromDataFolder(plugin.getDataFolder(), "gui.yml");
+} catch (Exception e) {
   e.printStackTrace();
 }
-
-List<Map<String, Object>> data = (List<Map<String, Object>>) config.getList("data");
-
-SimpleGuiFormat format = new SimpleGuiFormat(data);
-
 ...
 
 ```
 
-## `Gui.yml` example
+## `Gui.yml` example (For Server Owners)
 ```yaml
 data:
 - stack:
