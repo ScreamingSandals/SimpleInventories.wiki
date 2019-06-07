@@ -38,7 +38,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    <dependency>
      <groupId>misat11.lib.sgui</groupId>
      <artifactId>SimpleGuiFormat</artifactId>
-     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.4 -->
+     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.6 -->
      <scope>compile</scope>
    </dependency>
    ```
