@@ -3,7 +3,25 @@
 ## What is SimpleGuiFormat?
 SimpleGuiFormat is library for generating gui menu in spigot plugin, example for shops, but it could be used for anything!
 
-## How to use?
+## For Server Owner
+[Example format](https://github.com/Misat11/SimpleGuiFormat/wiki/YAML-format)
+
+Variables: 
+* [absolute](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-absolute)
+* [clone](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone)
+* [clone-method](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone-method)
+* [column](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-column)
+* [id](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-id)
+* [items](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-items)
+* [linebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-linebreak)
+* [pagebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-pagebreak)
+* [properties](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-properties)
+* [row](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-row)
+* [skip](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-skip)
+* [stack](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-stack)
+
+## For Plugin Developers
+
 1. Import maven repository
    ```xml
    <repository>
