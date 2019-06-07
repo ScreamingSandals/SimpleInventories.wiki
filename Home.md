@@ -4,9 +4,9 @@
 SimpleGuiFormat is library for generating gui menu in spigot plugin, example for shops, but it could be used for anything!
 
 ## For Server Owner
-[Example format](https://github.com/Misat11/SimpleGuiFormat/wiki/YAML-format)
+### [Example format](https://github.com/Misat11/SimpleGuiFormat/wiki/YAML-format)
 
-Variables: 
+### Variables: 
 * [absolute](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-absolute)
 * [clone](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone)
 * [clone-method](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone-method)
@@ -19,6 +19,10 @@ Variables:
 * [row](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-row)
 * [skip](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-skip)
 * [stack](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-stack)
+
+### Plugins using this library
+1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
+1. [ZombieApocalypse](https://www.spigotmc.org/resources/zombieapocalypse.34779/) - since 2.0.4
 
 ## For Plugin Developers
 
@@ -89,7 +93,3 @@ Variables:
 1. Build your plugin and enjoy it
 
    `mvn install`
-
-## Plugins using this library
-1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
-1. [ZombieApocalypse](https://www.spigotmc.org/resources/zombieapocalypse.34779/) - since 2.0.4
