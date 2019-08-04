@@ -5,7 +5,7 @@ There are three clone methods:
 1. `default`, `missing` - This is the default mehod! It clones just missing variables!
 
    ```yaml
-   - id: §hello
+   - id: hello
      stack:
        ==: org.bukkit.inventory.ItemStack
        v: 1519
@@ -21,7 +21,7 @@ There are three clone methods:
 1. `override` - This always clones all variables from parent item!
 
    ```yaml
-   - id: §hello
+   - id: hello
      stack:
        ==: org.bukkit.inventory.ItemStack
        v: 1519
@@ -37,7 +37,7 @@ There are three clone methods:
 1. `increment`, `increment-<method>` - This merges two lists (for example `items:`) and for other variables uses method after dash `increment-missing`, `increment-override`
 
    ```yaml
-   - id: §hello
+   - id: hello
      stack:
        ==: org.bukkit.inventory.ItemStack
        v: 1519
