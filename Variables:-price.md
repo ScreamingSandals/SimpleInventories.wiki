@@ -6,7 +6,7 @@ Just price:
 - stack:
     ==: org.bukkit.inventory.ItemStack
     ...
-  price: 5
+  price: 5 # <---
   price-type: bronze
 ```
 
