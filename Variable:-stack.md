@@ -52,3 +52,4 @@ Using SimpleGuiFormat Stack:
       ==: ItemMeta
       meta-type: UNSPECIFIC
       display-name: "Armor"
+```
