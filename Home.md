@@ -38,7 +38,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    <dependency>
      <groupId>misat11.lib.sgui</groupId>
      <artifactId>SimpleGuiFormat</artifactId>
-     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.6 -->
+     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.9 -->
      <scope>compile</scope>
    </dependency>
    ```
@@ -49,8 +49,16 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    Bukkit.getServer().getPluginManager().registerEvents(new InventoryListener(), plugin); // for all guis
 
    ...
+   Options options = new Options();
+   options.setPrefix("My gui");
+   options.setBackItem(backItem);
+   options.setPageBackItem(pageBackItem);
+   options.setForwardItem(pageForwardItem);
+   options.setCosmeticItem(cosmeticItem);
 
-   SimpleGuiFormat format = new SimpleGuiFormat("My gui", backItem, pageBackItem, pageForwardItem, cosmeticItem);
+   // and more and more options you can set here
+
+   SimpleGuiFormat format = new SimpleGuiFormat(options); # create new format with options
    format.load(plugin.getDataFolder(), "gui.yml"); // load yml file
 
    // here you can modify 
