@@ -26,6 +26,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 * [row](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-row)
 * [skip](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-skip)
 * [stack](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-stack)
+* [visible](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-visible)
 
 ### Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
