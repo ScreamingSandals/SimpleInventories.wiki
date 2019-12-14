@@ -27,7 +27,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 
 ### Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
-1. [ZombieApocalypse](https://www.spigotmc.org/resources/zombieapocalypse.34779/) - since 2.0.4
+1. [ZombieApocalypse](https://www.spigotmc.org/resources/zombieapocalypse.34779/) - since 2.0.4 (now have deprecated version)
 
 ## For Plugin Developers
 
