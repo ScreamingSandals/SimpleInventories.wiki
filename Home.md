@@ -14,6 +14,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 * [column](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-column)
 * [define](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-define)
 * [id](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-id)
+* [include](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-include)
 * [items](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-items)
 * [linebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-linebreak)
 * [pagebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-pagebreak)
@@ -42,7 +43,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    <dependency>
      <groupId>misat11.lib.sgui</groupId>
      <artifactId>SimpleGuiFormat</artifactId>
-     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.9 -->
+     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.10-snap5 -->
      <scope>compile</scope>
    </dependency>
    ```
