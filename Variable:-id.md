@@ -6,4 +6,4 @@ This marks your item with id for future clones or adjustments!
   ...
 ```
 
-Then you can use ids with $ prefix: `$myBestItem`
+Then you will have to use ids on other places with $ prefix: `$myBestItem`
