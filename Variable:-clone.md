@@ -14,7 +14,11 @@ There are three types:
   items:
   - ...
 ```
-You can also clone cosmetic with this:
-```
-- cosmetic
+You can also clone cosmetic with this short format:
+```yaml
+...
+- STONE
+- cosmetic # <---
+- STONE
+...
 ```
