@@ -14,3 +14,7 @@ There are three types:
   items:
   - ...
 ```
+You can also clone cosmetic with this:
+```
+- cosmetic
+```
