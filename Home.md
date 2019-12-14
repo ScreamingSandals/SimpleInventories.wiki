@@ -8,13 +8,17 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 
 ### Variables: 
 * [absolute](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-absolute)
+* [animation](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-animation)
 * [clone](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone)
 * [clone-method](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone-method)
 * [column](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-column)
+* [define](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-define)
 * [id](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-id)
 * [items](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-items)
 * [linebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-linebreak)
 * [pagebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-pagebreak)
+* [price](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-price)
+* [price-type](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-price-type)
 * [properties](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-properties)
 * [row](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-row)
 * [skip](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-skip)
