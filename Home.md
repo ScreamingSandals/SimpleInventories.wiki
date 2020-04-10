@@ -7,28 +7,28 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 ### [Example format](https://github.com/Misat11/SimpleGuiFormat/wiki/YAML-format)
 
 ### Variables: 
-* [absolute](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-absolute)
+* [absolute](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-absolute)
 * [animation](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-animation)
-* [clone](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone)
-* [clone-method](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-clone-method)
-* [column](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-column)
+* [clone](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-clone)
+* [clone-method](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-clone-method)
+* [column](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-column)
 * [conditions](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-conditions)
 * [define](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-define)
 * [disabled](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-disabled)
-* [id](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-id)
+* [id](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-id)
 * [include](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-include)
 * [insert](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-insert)
-* [items](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-items)
-* [linebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-linebreak)
-* [pagebreak](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-pagebreak)
+* [items](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-items)
+* [linebreak](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-linebreak)
+* [pagebreak](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-pagebreak)
 * [price](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-price)
 * [price-type](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-price-type)
-* [properties](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-properties)
-* [row](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-row)
-* [skip](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-skip)
+* [properties](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-properties)
+* [row](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-row)
+* [skip](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-skip)
 * [times](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-times)
 * [times-methods](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-times-methods)
-* [stack](https://github.com/Misat11/SimpleGuiFormat/wiki/Variable:-stack)
+* [stack](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-stack)
 * [visible](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-visible)
 * [write](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-write)
 
@@ -48,9 +48,9 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 1. Include dependency
    ```xml
    <dependency>
-     <groupId>misat11.lib.sgui</groupId>
-     <artifactId>SimpleGuiFormat</artifactId>
-     <version>SELECTED_VERSION</version> <!-- current version is: 0.0.10-snap5 -->
+     <groupId>org.screamingsandals.simpleguiformat</groupId>
+     <artifactId>SimpleGuiFormat-Core</artifactId>
+     <version>LATEST_VERSION_HERE</version>
      <scope>compile</scope>
    </dependency>
    ```
@@ -58,7 +58,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    ```java
    ...
 
-   Bukkit.getServer().getPluginManager().registerEvents(new InventoryListener(), plugin); // for all guis
+   InventoryListener.init(this); // for all guis
 
    ...
    Options options = new Options();
@@ -71,7 +71,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
    // and more and more options you can set here
 
    SimpleGuiFormat format = new SimpleGuiFormat(options); # create new format with options
-   format.load(plugin.getDataFolder(), "gui.yml"); // load yml file
+   format.loadFromDataFolder(plugin.getDataFolder(), "gui.yml"); // load yml file
 
    // here you can modify 
 
@@ -99,8 +99,8 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
              <configuration>
                <relocations>
                  <relocation>
-                   <pattern>misat11.lib</pattern>
-                   <shadedPattern>${project.groupId}.lib</shadedPattern>
+                   <pattern>org.screamingsandals.simpleguiformat</pattern>
+                   <shadedPattern>${project.groupId}.sgui</shadedPattern>
                  </relocation>
                </relocations>
              </configuration>
