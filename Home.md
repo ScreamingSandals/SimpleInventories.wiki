@@ -1,36 +1,36 @@
-# SimpleGuiFormat
+# SimpleInventories
 
-## What is SimpleGuiFormat?
-SimpleGuiFormat is library for generating gui menu in spigot plugin, example for shops, but it could be used for anything!
+## What is SimpleInventories?
+SimpleInventories is library for generating gui menu in spigot plugin, example for shops, but it could be used for anything!
 
 ## For Server Owner
-### [Example format](https://github.com/Misat11/SimpleGuiFormat/wiki/YAML-format)
+### [Example format](https://github.com/ScreamingSandals/SimpleInventories/wiki/YAML-format)
 
 ### Variables: 
-* [absolute](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-absolute)
-* [animation](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-animation)
-* [clone](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-clone)
-* [clone-method](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-clone-method)
-* [column](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-column)
-* [conditions](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-conditions)
-* [define](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-define)
-* [disabled](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-disabled)
-* [id](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-id)
-* [include](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-include)
-* [insert](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-insert)
-* [items](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-items)
-* [linebreak](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-linebreak)
-* [pagebreak](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-pagebreak)
-* [price](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-price)
-* [price-type](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-price-type)
-* [properties](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-properties)
-* [row](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-row)
-* [skip](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-skip)
-* [times](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-times)
-* [times-methods](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-times-methods)
-* [stack](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-stack)
-* [visible](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-visible)
-* [write](https://github.com/ScreamingSandals/SimpleGuiFormat/wiki/Variable:-write)
+* [absolute](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-absolute)
+* [animation](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-animation)
+* [clone](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-clone)
+* [clone-method](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-clone-method)
+* [column](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-column)
+* [conditions](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-conditions)
+* [define](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-define)
+* [disabled](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-disabled)
+* [id](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-id)
+* [include](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-include)
+* [insert](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-insert)
+* [items](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-items)
+* [linebreak](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-linebreak)
+* [pagebreak](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-pagebreak)
+* [price](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-price)
+* [price-type](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-price-type)
+* [properties](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-properties)
+* [row](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-row)
+* [skip](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-skip)
+* [times](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-times)
+* [times-methods](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-times-methods)
+* [stack](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-stack)
+* [visible](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-visible)
+* [write](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-write)
 
 ### Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
@@ -48,8 +48,8 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 1. Include dependency
    ```xml
    <dependency>
-     <groupId>org.screamingsandals.simpleguiformat</groupId>
-     <artifactId>SimpleGuiFormat-Core</artifactId>
+     <groupId>org.screamingsandals.simpleinventories</groupId>
+     <artifactId>SimpleInventories-Core</artifactId>
      <version>LATEST_VERSION_HERE</version>
      <scope>compile</scope>
    </dependency>
@@ -70,7 +70,7 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
 
    // and more and more options you can set here
 
-   SimpleGuiFormat format = new SimpleGuiFormat(options); # create new format with options
+   SimpleInventories format = new SimpleInventories(options); # create new format with options
    format.loadFromDataFolder(plugin.getDataFolder(), "gui.yml"); // load yml file
 
    // here you can modify 
@@ -99,8 +99,8 @@ SimpleGuiFormat is library for generating gui menu in spigot plugin, example for
              <configuration>
                <relocations>
                  <relocation>
-                   <pattern>org.screamingsandals.simpleguiformat</pattern>
-                   <shadedPattern>${project.groupId}.sgui</shadedPattern>
+                   <pattern>org.screamingsandals.simpleinventories</pattern>
+                   <shadedPattern>${project.groupId}.si</shadedPattern>
                  </relocation>
                </relocations>
              </configuration>
