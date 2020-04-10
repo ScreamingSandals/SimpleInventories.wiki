@@ -5,15 +5,15 @@ This library use `.yml` files for guis!
 Just load it as any other `.yml` configuration file!
 ```java
 
-import org.screamingsandals.simpleguiformat.SimpleGuiFormat;
-import org.screamingsandals.simpleguiformat.inventory.Options;
+import org.screamingsandals.simpleinventories.SimpleInventories;
+import org.screamingsandals.simpleinventories.inventory.Options;
 
 ...
 Options options = new Options();
 
 // some configuration
 
-SimpleGuiFormat format = new SimpleGuiFormat(options);
+SimpleInventories format = new SimpleInventories(options);
 
 try {
   format.loadFromDataFolder(plugin.getDataFolder(), "gui.yml");
