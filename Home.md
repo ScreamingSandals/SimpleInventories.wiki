@@ -41,8 +41,8 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
 1. Import maven repository
    ```xml
    <repository>
-     <id>mtorus-repo</id>
-     <url>https://jenkins.mtorus.cz/plugin/repository/everything/</url>
+     <id>screaming-repo</id>
+     <url>https://repo.screamingsandals.org</url>
    </repository>
    ```
 1. Include dependency
