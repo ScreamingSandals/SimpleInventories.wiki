@@ -1,4 +1,4 @@
-# `conditions`
+# `conditions` (YAML only)
 This variable is used for dynamic changes according to current conditions.
 ```yaml
 - type: item_definition
