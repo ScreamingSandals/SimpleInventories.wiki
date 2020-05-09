@@ -6,7 +6,15 @@ There are three types of line break:
 1. `after` - Breaks line after item, so next items will be on next line
 1. `both` - Breaks before and after item
 
+Yaml:
 ```yaml
 - stack: ...
   linebreak: after
+```
+
+Groovy:
+```groovy
+item('...') {
+  linebreak 'after'
+}
 ```
