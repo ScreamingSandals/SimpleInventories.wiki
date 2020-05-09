@@ -15,12 +15,12 @@ Yaml:
 Note that you can't do this:
 ```yaml
 - define: %placeholder%
-  type: STONE # this will be ignored
+  stack: STONE # this will be ignored
 ```
 You must do this:
 ```yaml
 - define: %placeholder%
-- type: STONE # type can't have same hyphen as definition
+- stack: STONE # type can't have same hyphen as definition
 ```
 
 Groovy:
