@@ -11,3 +11,15 @@ Yaml:
 - locate: '$test'
   stack: 'SPONGE'
 ```
+
+Groovy:
+```groovy
+hidden('test') {
+  item('DIRT')
+  item('STONE')
+}
+
+item('SPONGE') {
+  locate '$test'
+}
+```
