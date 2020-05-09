@@ -24,6 +24,14 @@ With price-type without separator (price-type can't start with `of` and parsing 
 
 Groovy:
 
+Just price:
+```groovy
+item('...') {
+  price '5' // <---
+  priceType 'bronze'
+}
+```
+
 With price-type using seperator `of`:
 ```groovy
 item('...') {
