@@ -16,7 +16,5 @@ category('...') {
   item('...')
   item('...')
   item('...')
-  item('...')
-  item('...')
 }
 ```
