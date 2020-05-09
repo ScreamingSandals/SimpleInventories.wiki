@@ -5,7 +5,7 @@ This variable will modify clones generated with variable times.
 
 Yaml:
 ```yaml
-- type: STONE
+- stack: STONE
   id: myStone # this will be removed for next items
   skip: 6 # this will stay here
   times: 6
@@ -13,7 +13,7 @@ Yaml:
 ```
 You can also use all these methods for one item:
 ```yaml
-- type: DIRT
+- stack: DIRT
   id: myDirt # this will be removed for next items
   skip: 6 # this will be removed for next items
   times: 7
