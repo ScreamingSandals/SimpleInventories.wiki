@@ -12,7 +12,15 @@ There are 9 colums (3 with name)
 * `7`
 * `8`, `right`, `last`
 
+Yaml:
 ```yaml
 - stack: ...
   column: center
+```
+
+Groovy:
+```groovy
+item('...') {
+  column 'center'
+}
 ```
