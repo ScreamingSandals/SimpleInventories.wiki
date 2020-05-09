@@ -3,11 +3,10 @@ Properties is not used by this library but you can use it in your plugin. We rec
 
 There are more variants how to work with properties!
 
+Yaml:
 Properties with variables:
 ```yaml
-- stack:
-    ==: org.bukkit.inventory.ItemStack
-    ...
+- stack: ...
   properties:
   - name: myProperty
     variable: "Hello World"
@@ -18,9 +17,7 @@ Properties with variables:
 
 Multiple properties without variables:
 ```yaml
-- stack:
-    ==: org.bukkit.inventory.ItemStack
-    ...
+- stack: ...
   properties:
   - myProperty
   - anotherProperty
@@ -28,21 +25,29 @@ Multiple properties without variables:
 
 Single property without variable:
 ```yaml
-- stack:
-    ==: org.bukkit.inventory.ItemStack
-    ...
+- stack: ...
   properties: myProperty
+```
+
+Groovy:
+```groovy
+item('...') {
+  property 'myProperty' // single property without variables
+  property('anotherProperty', [ // single property with variables
+    variable: 'Hello',
+    variable2: 'World!'
+  ])
+}
 ```
 
 ## How to use it in code:
 ```java
 ...
 
-ItemInfo item = /* here you can get item from somewhere, example from event by */ event.getItem();
-ItemData data = item.getData();
+PlayerItemInfo item = /* here you can get item from somewhere, example from event by */ event.getItem();
 
-if (data.hasProperties()) { // Check if properties are exists
-  for (Property property : data.getProperties()) {
+if (item.hasProperties()) { // Check if properties are exists
+  for (Property property : item.getProperties()) {
     /* Here you can do some actions with property */
   }
 }
