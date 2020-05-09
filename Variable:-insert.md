@@ -21,7 +21,7 @@ Yaml:
   - STONE
   - DIRT
 
-- type: GLOWSTONE
+- stack: GLOWSTONE
   id: myBlock
 ```
 
