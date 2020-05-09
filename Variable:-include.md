@@ -1,5 +1,7 @@
 # `include`
 This variable link other file to place where is it.
+
+Yaml:
 ```yaml
 - include: [loader]:[variable with data]@<file>
 # Example usage
@@ -23,4 +25,18 @@ You must do this:
 ```yaml
 - include: file
 - type: STONE # type can't have same hyphen as definition
+```
+
+Groovy:
+```groovy
+inventory {
+  // include '[loader]:[variable with data]@<file>'
+  // Example usage
+  include 'yml:shop3@shop.yml'
+  item('...') {
+    include ':shop3@shop.yml'
+  }
+  include 'shop.yml'
+  include 'csv@shop.csv'
+}
 ```
