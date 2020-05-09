@@ -20,7 +20,7 @@ item('...') {
   animation {
     stack 'DIRT'
     stack 'STONE'
-    stack 'SPONGE' {
+    stack ('SPONGE') {
       name 'Spongeee!!'
     }
     stack 'DIAMOND_SWORD'
