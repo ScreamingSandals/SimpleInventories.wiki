@@ -20,7 +20,7 @@ Note that you can't do this:
 You must do this:
 ```yaml
 - define: %placeholder%
-- stack: STONE # type can't have same hyphen as definition
+- stack: STONE # stack can't have same hyphen as definition
 ```
 
 Groovy:
