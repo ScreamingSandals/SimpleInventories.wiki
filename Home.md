@@ -15,6 +15,7 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
 * [conditions](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-conditions)
 * [define](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-define)
 * [disabled](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-disabled)
+* [execute](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-execute)
 * [id](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-id)
 * [include](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-include)
 * [insert](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-insert)
@@ -35,6 +36,7 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
 ### Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
 1. [ZombieApocalypse](https://www.spigotmc.org/resources/zombieapocalypse.34779/) - since 2.0.4 (now have deprecated version)
+1. [SimpleInventories](https://ci.screamingsandals.org/job/SimpleInventories/lastSuccessfulBuild/) of course
 
 ## For Plugin Developers
 
