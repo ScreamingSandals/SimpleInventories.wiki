@@ -6,6 +6,7 @@ There are three types:
 1. `$id` - This clones item with id. Item with id must be created before this!
 1. `cosmetic` - This clones cosmetic itemstack. This ItemStack is parameter for StaticGuiCreator.
 
+Yaml:
 ```yaml
 - stack:
     ==: org.bukkit.inventory.ItemStack
@@ -20,5 +21,17 @@ You can also clone cosmetic with this short format:
 - STONE
 - cosmetic # <---
 - STONE
+...
+```
+
+Groovy:
+```groovy
+...
+item('STONE')
+itemClone('previous') {
+  /* items */
+}
+cosmetic()
+item('STONE')
 ...
 ```
