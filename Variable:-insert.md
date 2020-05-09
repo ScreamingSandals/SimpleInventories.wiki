@@ -9,7 +9,7 @@ Yaml:
   - STONE
   - DIRT
 
-- type: LIME_WOOL
+- stack: LIME_WOOL
   id: myMenu
 
 # Example 2
