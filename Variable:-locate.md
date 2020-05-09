@@ -1,5 +1,5 @@
 # `locate`
-This variable can send you on click to category with another id.
+This variable can send you on click to category with another id or to `main`.
 
 Yaml:
 ```yaml
