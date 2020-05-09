@@ -1,7 +1,16 @@
 # `visible`
 If visible is true item is visible else item is invisible.
+
+Yaml:
 ```yaml
-- type: item_definition
+- stack: item_definition
   visible: true
+```
+
+Groovy:
+```groovy
+item('item_definition') {
+  visible(true)
+}
 ```
    
