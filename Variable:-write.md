@@ -11,7 +11,7 @@ Yaml:
 ```
 
 Groovy:
-Because these variable is not needed with true (that's default), only with false, we have special structure for this in Groovy.
+Because this variable is not needed with true (that's default), only with false, we have special structure for this in Groovy.
 ```groovy
 hidden('myContainer') /* <-- This is an id*/ {
   /* Here can be just items */
