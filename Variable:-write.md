@@ -1,5 +1,5 @@
 # `write`
-If write is false, then this item won't be rendered. You can use it for example for hidden guis.
+If write is false, then this item won't be rendered. You can use it for example for hidden guis. Also look to [`locate`](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable%3A-locate)
 
 Yaml:
 ```yaml
