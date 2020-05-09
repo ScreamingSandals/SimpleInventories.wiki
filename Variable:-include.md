@@ -19,12 +19,12 @@ You don't have to specify loader but when you have another extension than is nor
 Note that you can't do this:
 ```yaml
 - include: file
-  type: STONE # this will be ignored
+  stack: STONE # this will be ignored
 ```
 You must do this:
 ```yaml
 - include: file
-- type: STONE # type can't have same hyphen as definition
+- stack: STONE # type can't have same hyphen as definition
 ```
 
 Groovy:
