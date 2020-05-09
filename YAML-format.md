@@ -27,15 +27,7 @@ try {
 ## `Gui.yml` example (For Server Owners)
 ```yaml
 data:
-- stack:
-    ==: org.bukkit.inventory.ItemStack
-    v: 1519 # version of ItemStack (1519 = 1.13, 1952 = 1.14, on legacy versions don't use this variable)
-    type: DIAMOND_CHESTPLATE
-    amount: 1
-    meta:
-      ==: ItemMeta
-      meta-type: UNSPECIFIC
-      display-name: "Armor"
+- stack: DIAMOND_CHESTPLATE;1;Armor
   items:
   - myCustomVariable: myCustomValue
     myCustomVariable2: myCustomValue2
