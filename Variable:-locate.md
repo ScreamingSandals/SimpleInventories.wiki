@@ -1,0 +1,13 @@
+# `locate`
+This variable can send you on click to category with another id.
+
+Yaml:
+```yaml
+- write: false
+  id: test
+  items:
+  - DIRT
+  - STONE
+- locate: '$test'
+  stack: 'SPONGE'
+```
