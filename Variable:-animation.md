@@ -3,9 +3,7 @@ Animations is variable for make animations in your inventory. It's list of ItemS
 
 Yaml:
 ```yaml
-- stack:
-   ==: org.bukkit.inventory.ItemStack
-   ...
+- stack: ...
   animation:
   - DIRT
   - STONE
