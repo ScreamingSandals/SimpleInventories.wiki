@@ -8,9 +8,7 @@ There are three types:
 
 Yaml:
 ```yaml
-- stack:
-    ==: org.bukkit.inventory.ItemStack
-    ...
+- stack: ...
 - clone: previous
   items:
   - ...
