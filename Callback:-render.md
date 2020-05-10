@@ -14,6 +14,6 @@ inventory {
      }
    }
 }
-
-
 ```
+
+All methods available inside render can be found [here](https://docs.screamingsandals.org/simpleinventories/simpleinventories-core/org/screamingsandals/simpleinventories/groovy/callback/GroovyRenderCallback.GroovyRenderBuilder.html)
