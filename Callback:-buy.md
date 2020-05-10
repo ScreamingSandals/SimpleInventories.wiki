@@ -3,6 +3,9 @@ This callback is called after preClick if item has price defined and generic sho
 It's useful to register this callback just globally. 
 
 ```groovy
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.Material;
+
 inventory {
    buy {
      // this callback will run when you click on some item with price
