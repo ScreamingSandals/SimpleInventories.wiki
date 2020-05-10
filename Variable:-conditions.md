@@ -14,3 +14,5 @@ This variable is used for dynamic changes according to current conditions.
     then:
     - disabled: true
 ```
+
+For groovy equívalent look here: [Render callback](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-render)
