@@ -4,7 +4,7 @@ This callback is called when InventoryListener starts processing an item click. 
 ```groovy
 inventory {
    preClick {
-     player.sendMessage 'This message you will see when any item is clicked!'
+     player.sendMessage 'This message you will see when any item or any slot is clicked!'
    }
 
    item ('STONE')
