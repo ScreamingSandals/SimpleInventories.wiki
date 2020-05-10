@@ -15,12 +15,16 @@ There are 9 colums (3 with name)
 Yaml:
 ```yaml
 - stack: ...
-  column: center
+  column: 1
 ```
 
 Groovy:
 ```groovy
 item('...') {
-  column 'center'
+  column 1
 }
 ```
+
+Result:
+
+[[images/column-1.png]]
