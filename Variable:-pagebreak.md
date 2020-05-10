@@ -18,3 +18,7 @@ item('...') {
   pagebreak 'after'
 }
 ```
+
+Result:
+
+[[images/pagebreak-1.png]]
