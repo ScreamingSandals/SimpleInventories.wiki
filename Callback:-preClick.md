@@ -12,6 +12,9 @@ inventory {
      preClick {
        player.sendMessage 'This message you will see just when this specific gravel is clicked'
      }
+
+     /* Items inside category won't be affected with parent's callbacks */
+     item('DIRT')
    }
 }
 ```
