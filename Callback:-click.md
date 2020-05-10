@@ -9,8 +9,8 @@ inventory {
 
    item ('STONE')
    item ('GRAVEL') {
-     preClick {
-       click.sendMessage 'This message you will see just when this specific gravel is clicked'
+     click {
+       player.sendMessage 'This message you will see just when this specific gravel is clicked'
      }
 
      /* Items inside category won't be affected with parent's callbacks */
@@ -19,4 +19,4 @@ inventory {
 }
 ```
 
-All methods available inside preClick can be found [here](https://docs.screamingsandals.org/simpleinventories/simpleinventories-core/org/screamingsandals/simpleinventories/events/PostActionEvent.html)
+All methods available inside click can be found [here](https://docs.screamingsandals.org/simpleinventories/simpleinventories-core/org/screamingsandals/simpleinventories/events/PostActionEvent.html)
