@@ -9,7 +9,7 @@
   * [clone](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-clone)
   * [clone-method](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-clone-method)
   * [column](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-column)
-  * [conditions (YAML Only)](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-conditions)
+  * [conditions](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-conditions) (YAML Only)
   * [define](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-define)
   * [disabled](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-disabled)
   * [execute](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-execute)
