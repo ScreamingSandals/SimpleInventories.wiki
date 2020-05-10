@@ -9,12 +9,16 @@ There are three types of line break:
 Yaml:
 ```yaml
 - stack: ...
-  linebreak: after
+  linebreak: before
 ```
 
 Groovy:
 ```groovy
 item('...') {
-  linebreak 'after'
+  linebreak 'before'
 }
 ```
+
+Result:
+
+[[images/linebreak-1.png]]
