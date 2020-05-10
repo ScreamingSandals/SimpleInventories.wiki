@@ -1,5 +1,5 @@
 # `open`
-This callback is called when someone open gui or subgui. This callback is cancellable so you can check, if it's canceled or cancel it. When it's canceled, the inventory will just close. Can be used just globally, you can't register it to an item. These callbacks are called while OpenInventoryEvent is called.
+This callback is called when someone opens gui or subgui. This callback is cancellable so you can check, if it's canceled or cancel it. When it's canceled, the inventory will just close. Can be used just globally, you can't register it to an item. These callbacks are called while OpenInventoryEvent is called.
 
 ```groovy
 inventory {
