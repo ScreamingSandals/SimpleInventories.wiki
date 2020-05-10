@@ -12,6 +12,9 @@ inventory {
      render {
        player.sendMessage 'This message you will see just when this specific gravel is rendered'
      }
+
+     /* Items inside category won't be affected with parent's callbacks */
+     item('DIRT')
    }
 }
 ```
