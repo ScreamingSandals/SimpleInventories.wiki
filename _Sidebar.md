@@ -1,4 +1,4 @@
-# SimpleInventories Wiki
+### SimpleInventories Wiki
 * [Welcome on this wiki](https://github.com/ScreamingSandals/SimpleInventories/wiki/Home)
 * **Formats:**
   * [Groovy Format](https://github.com/ScreamingSandals/SimpleInventories/wiki/Groovy-Format) 
