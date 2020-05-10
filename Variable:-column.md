@@ -21,7 +21,7 @@ Yaml:
 Groovy:
 ```groovy
 item('...') {
-  column 1
+  column(1)
 }
 ```
 
