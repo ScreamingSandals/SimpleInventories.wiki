@@ -14,3 +14,6 @@ item('...') {
   skip(3)
 }
 ```
+
+Result:
+[[images/skip-1.png]]
