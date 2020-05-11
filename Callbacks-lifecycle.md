@@ -1,4 +1,4 @@
-# Callbacks lifecycle
+# Callbacks lifecycle (Groovy only)
 
 There are many types of callbacks. Some of them is just for the inventory, some of them can be bound to specific item. Is it running when some events is called or created or when?
 
