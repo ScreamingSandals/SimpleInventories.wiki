@@ -1,4 +1,4 @@
-# `click`
+# `click` (Groovy only)
 This callback is called when inventory listener couldn't find any action related with clicked item. So unlike the preClick callback, this callback is not fired everytime. This callback is cancellable so you can check, if it's canceled or cancel it. The cancelation will do nothing. Can be used with single item or with all items. These callbacks are called while PostActionEvent is called.
 
 ```groovy
