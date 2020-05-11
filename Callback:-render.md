@@ -1,4 +1,4 @@
-# `render`
+# `render` (Groovy only)
 This callback is used for handle item generation from groovy file. Can be used with single item or with all items. These callbacks are called while GenerateItemEvent is called.
 
 ```groovy
