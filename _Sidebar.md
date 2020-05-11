@@ -31,6 +31,7 @@
   * [visible](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-visible)
   * [write](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-write)
 * **Callbacks:** (Groovy only)
+  * [Callbacks Lifecycle](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callbacks-Lifecycle)
   * [open](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-open)
   * [close](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-close)
   * [render](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-render)
