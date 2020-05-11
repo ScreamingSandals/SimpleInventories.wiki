@@ -1,4 +1,4 @@
-# `buy`
+# `buy` (Groovy only)
 This callback is called after preClick if item has price defined and generic shop is enabled for this inventory. This callback is cancellable so you can check, if it's canceled or cancel it. The cancelation will do nothing. Can be used with single item or with all items. These callbacks are called while ShopTransactionEvent is called.
 It's useful to register this callback just globally. 
 
