@@ -1,4 +1,4 @@
-# `preClick`
+# `preClick` (Groovy only)
 This callback is called when InventoryListener starts processing an item click. This callback is cancellable so you can check, if it's canceled or cancel it. When it's canceled, the inventory will just close. Can be used with single item or with all items. These callbacks are called while PreActionEvent is called. 
 
 ```groovy
