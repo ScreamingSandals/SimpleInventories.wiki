@@ -86,6 +86,9 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
    // here you cannot modify format
 
    ...
+   // somewhere in code you will need a way how to open it
+   format.openForPlayer(player);
+   ...
    ```
 1. Relocate package
    ```xml
