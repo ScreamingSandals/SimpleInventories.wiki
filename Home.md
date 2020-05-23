@@ -65,7 +65,7 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
    InventoryListener.init(this); // for all guis
 
    ...
-   Options options = new Options();
+   Options options = new Options(this);
    options.setPrefix("My gui");
    options.setBackItem(backItem);
    options.setPageBackItem(pageBackItem);
