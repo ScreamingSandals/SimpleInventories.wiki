@@ -74,7 +74,7 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
 
    // and more and more options you can set here
 
-   SimpleInventories format = new SimpleInventories(options); # create new format with options
+   SimpleInventories format = new SimpleInventories(options); // create new format with options
    format.loadFromDataFolder(plugin.getDataFolder(), "gui.yml"); // load yml/groovy file
 
    // here you can modify 
