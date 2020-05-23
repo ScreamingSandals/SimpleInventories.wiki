@@ -9,7 +9,7 @@ import org.screamingsandals.simpleinventories.SimpleInventories;
 import org.screamingsandals.simpleinventories.inventory.Options;
 
 ...
-Options options = new Options();
+Options options = new Options(myAwesomePlugin);
 
 // some configuration
 
