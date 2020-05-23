@@ -19,6 +19,7 @@
   * [items](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-items)
   * [linebreak](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-linebreak)
   * [locate](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-locate)
+  * [options](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-options)
   * [pagebreak](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-pagebreak)
   * [price](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-price)
   * [price-type](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-price-type)
