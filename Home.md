@@ -34,6 +34,7 @@ SimpleInventories is library for generating gui menu in spigot plugin, example f
 * [stack](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-stack)
 * [visible](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-visible)
 * [write](https://github.com/ScreamingSandals/SimpleInventories/wiki/Variable:-write)
+* All items are in sidebar menu --->
 
 ### Plugins using this library
 1. [BedWars](https://www.spigotmc.org/resources/bedwars-rewritten.63714/) - since 0.1.0
