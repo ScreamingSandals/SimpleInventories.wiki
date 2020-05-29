@@ -19,6 +19,8 @@ data:
     render_header_start: 0
     render_footer_start: 45
     items_on_row: 9
+
+    inventoryType: CHEST
   items:
   - DIRT
   - STONE
@@ -50,6 +52,8 @@ inventory {
     renderHeaderStart 0
     renderFooterStart 45
     itemsOnRow 9
+
+    inventoryType 'CHEST'
   }
 
   category('DIRT') {
