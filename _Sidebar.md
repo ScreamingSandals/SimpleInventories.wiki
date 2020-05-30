@@ -39,3 +39,5 @@
   * [preClick](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-preClick)
   * [buy](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-buy)
   * [click](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-click)
+* **Examples:**
+  * [Making shop](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-buy) (Groovy only)
