@@ -25,6 +25,8 @@ try {
 ```
 
 ## `Gui.yml` example (For Server Owners)
+If you are not sure if your format is correct, then visit http://www.yamllint.com/ and paste here your code!
+
 ```yaml
 data:
 - stack: DIAMOND_CHESTPLATE;1;Armor
