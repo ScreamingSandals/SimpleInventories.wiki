@@ -25,7 +25,7 @@ try {
 ```
 
 ## `Gui.groovy` example (For Server Owners)
-f you are not sure if your format is correct, just try it and look at console! We don't know any online groovy checker.
+f you are not sure if your format is correct, just try it with SimpleInventories-Plugin and look at console! We don't know any online groovy checker.
 
 ```groovy
 inventory {
