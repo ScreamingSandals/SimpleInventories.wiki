@@ -1,4 +1,4 @@
-# Custom shop
+# Making shop with pure SimpleInventories plugin (Groovy only)
 If you want to create a custom shop, there are lot of methods that could help you with it. For this you will need groovy format, because in YAML you can't write any code blocks. Then you will need SimpleInventories-Plugin.
 
 Open your config.yml and put here these informations:
