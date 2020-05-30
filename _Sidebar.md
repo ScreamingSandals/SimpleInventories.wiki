@@ -40,4 +40,5 @@
   * [buy](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-buy)
   * [click](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-click)
 * **Examples:**
-  * [Making shop](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-buy) (Groovy only)
+  * [Making shop](https://github.com/ScreamingSandals/SimpleInventories/wiki/Example:-Making-shop-with-SimpleInventories) (Groovy only)
+  * [Making vault shop](https://github.com/ScreamingSandals/SimpleInventories/wiki/Example:-Making-vault-shop-with-SimpleInventories) (Groovy only)
