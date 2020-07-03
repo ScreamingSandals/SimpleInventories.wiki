@@ -7,12 +7,12 @@ This variable is used for dynamic changes according to current conditions.
   conditions:
   - if: "%this.a% == 1" # will be true
     then:
-    - type: item_definition
+      type: item_definition
     else:
-    - type: another_item_definition
+      type: another_item_definition
   - if: "%this.b% == 1" # will be false
     then:
-    - disabled: true
+      disabled: true
 ```
 
 For groovy equívalent look here: [Render callback](https://github.com/ScreamingSandals/SimpleInventories/wiki/Callback:-render)
